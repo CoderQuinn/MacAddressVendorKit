@@ -1,7 +1,7 @@
 {
   "authoritativeLandingPage": "https://standards.ieee.org/products-programs/regauth/",
-  "entryCount": 59441,
-  "generatedAt": "2026-12-21",
+  "entryCount": 59497,
+  "generatedAt": "2026-12-28",
   "redistributionState": "private_pending_permission_review",
   "schemaVersion": 1,
   "sources": [
@@ -9,24 +9,24 @@
       "filename": "oui.csv",
       "prefixBits": 24,
       "registry": "MA-L",
-      "rowCount": 40756,
-      "sha256": "9da312dccaf9f60a1b4e37fc204cbeffd7e86f0dc54dbc6b8d2896c1ec3b65a3",
+      "rowCount": 40790,
+      "sha256": "02608f7b17f882babfd41d0ea20a88cf5429751ea81059a4bf6d2ecb495086b1",
       "url": "https://standards-oui.ieee.org/oui/oui.csv"
     },
     {
       "filename": "mam.csv",
       "prefixBits": 28,
       "registry": "MA-M",
-      "rowCount": 6750,
-      "sha256": "318a07c6a2356628eee885cffc63542f29c80f012ee0482867aeea6dea32f164",
+      "rowCount": 6761,
+      "sha256": "c999063938cb8bda55ac314c98a5061f38b351d185eda6f35e48f7af6f5214e9",
       "url": "https://standards-oui.ieee.org/oui28/mam.csv"
     },
     {
       "filename": "oui36.csv",
       "prefixBits": 36,
       "registry": "MA-S",
-      "rowCount": 7360,
-      "sha256": "e8480aac083a7f6a6e40025706d9886e0922fc99d6c1a6af37463c3211067166",
+      "rowCount": 7371,
+      "sha256": "c664d533030a79425ec48f4c460ee0cd62e6d7d840b5aec8c48aa5121d7c3c97",
       "url": "https://standards-oui.ieee.org/oui36/oui36.csv"
     },
     {
